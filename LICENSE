@@ -1,21 +1,59 @@
-MIT License
+PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Pedro Belentani. All rights reserved.
 
-Copyright (c) 2026 Pedro Belentani (belentani7)
+THIS SOFTWARE AND ALL ASSOCIATED SOURCE CODE, DOCUMENTATION, DESIGNS, DATA,
+MODELS AND ASSETS (THE "WORK") ARE THE EXCLUSIVE PROPERTY OF THE COPYRIGHT
+HOLDER.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+NO LICENSE IS GRANTED. Access to this repository does not confer any right
+whatsoever, whether express or implied, including by estoppel, exhaustion or
+implication.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. PROHIBITED USES
+   You may NOT, without a prior written license signed by the copyright holder:
+   a. use, run, host, publish or commercially exploit the Work, in whole or in
+      part, for any purpose;
+   b. copy, download, mirror, scrape or clone the Work, including through
+      automated agents, crawlers, mirrors or datasets;
+   c. create derivative works, forks, ports, translations, adaptations or
+      reimplementations;
+   d. distribute, sublicense, rent, lease, sell or otherwise make the Work
+      available to any third party;
+   e. deploy or operate the Work, or any derivative, on any hosting platform,
+      including Vercel, Netlify, Cloudflare, AWS, Azure, GitHub Pages or any
+      equivalent service;
+   f. use the Work, or any output derived from it, to train, fine-tune,
+      evaluate or distill machine-learning models;
+   g. remove, obscure or alter this notice or any copyright, attribution or
+      proprietary legend.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. NO TRADEMARK OR BRAND RIGHTS
+   The names BELENTANI, NOIACORE, BLUESAIL, COSTA BRAVA SAILING, JUDAS ERA,
+   OMEGA, MANOS ABIERTAS, SECURE-T and their logos are unregistered or
+   registered trademarks of the copyright holder. No right to use them is
+   granted.
+
+3. THIRD-PARTY COMPONENTS
+   Dependencies fetched from public package registries remain under their own
+   licenses. This license covers only the original code of the Work.
+
+4. NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+5. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OF THE WORK.
+
+6. ENFORCEMENT
+   Unauthorized use is an infringement of copyright and of the applicable
+   national and EU legislation (including Directive 2001/29/EC and, where
+   applicable, the Spanish Royal Legislative Decree 1/1996). The copyright
+   holder will pursue every available civil and criminal remedy and will file
+   takedown notices with any hosting provider that serves an unauthorized copy.
+
+7. LICENSING ENQUIRIES
+   Written licensing requests: belentani7 (GitHub) — a separate commercial
+   agreement is required and is granted only by explicit signed contract.
